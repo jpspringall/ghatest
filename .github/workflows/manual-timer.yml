@@ -7,10 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print current time
-        run: echo "Current time: $(date)"
-      
+        run: echo "Current time $(date)"
+
       - name: Wait 10 seconds
         run: sleep 10
-      
+
       - name: Print current time again
-        run: echo "Current time: $(date)"
+        run: echo "Current time $(date)"
