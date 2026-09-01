@@ -40,6 +40,12 @@ jobs:
       - name: Print the input tag to STDOUT
         run: echo  The tags are ${{ inputs.tags }}
 
+  print-logLevel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print the input logLevel to STDOUT
+        run: echo  The tags are ${{ inputs.logLevel }}        
+
   Explore-GitHub-Actions:
     runs-on: ubuntu-latest
     steps:
